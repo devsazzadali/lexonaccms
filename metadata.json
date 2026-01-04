@@ -1,0 +1,8 @@
+{
+  "name": "LEXONAC - Premium Marketplace",
+  "description": "A high-end digital product and service marketplace for the Bangladeshi market, featuring manual bKash/Nagad verification and SaaS-grade UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
